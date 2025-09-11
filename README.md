@@ -1,2 +1,2 @@
-# HorarioEscola
-Horario de uma escola Ulbra Csl
+# HorarioDaEscola
+Horario de uma escola Ulbra Csl.
